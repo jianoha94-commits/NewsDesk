@@ -1,0 +1,99 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:07:19.787Z",
+  "issues": [
+    {
+      "category": "국내",
+      "categoryEn": "korea",
+      "title": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
+      "source": "연합뉴스TV",
+      "related": [
+        {
+          "title": "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wcjczLXZfMmJ3LWp4MUF3R0lwQzNKZEltVjYwRi1CUUxUN1VIU2VabFR5T3VxaFlNTGxpRGlCSlF6ZHRiU3VxT1B0ZFhic0M1UGNrckwwSVZIbGdKREJFeDc5UjFUUXZlUnFoQVRfVU1jUFVTc3fSAWZBVV95cUxQOVNlamlIWUpoNDNVVTBKeDZfVnlCZDVueklFX3ZiNlZrQ192OGxQTzRZTm5jMmJVZ2N6OHFON1FXQW9vQmQwUEZUb0dlUTJsQThILUNJdnVySl9oUUJkVlFsNlRHaVE?oc=5"
+        },
+        {
+          "title": "스페일 오늘 '조기총선'…극우진영 첫 집권할까",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MWVyYXpUbEhrejY1bWlnOVI2aFlHejhubUlaOEg1ODB1ZkVCdTYxaE5PeWFvS1h1ODRzZ1dFaUZlUTdPWXVvZzlaQWJwWjNOaDMtcV9wQzFaNDlfbnpQWDN2VXU4ZlprLTNZcFozZGxBLWM?oc=5"
+        },
+        {
+          "title": "스페인 총선 돌입…보수·극우 연합으로 정권 교체 유력",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWkJfZEI1TEtGcE1VamUtYXZuZDBoeUpNNV9fRUhxQVpVTmNSR1VxZFBYNm0yQld4ZVFMQVZwRjdnel9iM0FSVFpiejZrdFdmbDJpdlRZUmlXNGc?oc=5"
+        },
+        {
+          "title": "스페인 총선 앞둔 산체스 총리 “자체 조사선 좌파 진영이 이겨···패배 상상 못해”",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zbmpqU09ZZWN0Qk1QSVdDYWxFdndic2lpX2IwU2tJVzZSRHVJWVEwRzJGS2tTODFUdmlJWi0zMk1XNHlDbENpYmZJellTalVhbExLbzNmVksxQdIBX0FVX3lxTE12RlVqc2lpNDl2bC1Mb1B2Rk9hZ2x4OFhIQzJxUzdZQm0tdnhfTDNWdkhheEJ4b3lEeGdEQ3dXNVRmc1lrQ3kxZXpDUnpjMVN2bVluRV82VUNFVGR0SW9V?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-11-29-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LWQ1VnowWFl3S2RsVGpDdGFlS1Raa2JZMTdHX3U0VUxPelVKUHRwZ2IydVZsNG1uOHpHTGNzeElvTFUyclVIci11SjBacWRBMExEb1QxWWc3bG_SAWBBVV95cUxNbEpmeWY0VFNsWjJVT3RaWDlfOGdNajdvVFFPN1lSSEhJYkZuSHhsMWw1TTE5V2cyX0lXMFR6QjB0QnlfSHdzaWY0YWxhaUZxNWZ3eDFVQy1XZDFXMG0zWTA?oc=5",
+      "source": "연합뉴스",
+      "related": [],
+      "metrics": {
+        "kind": "coverage",
+        "value": 1,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 46,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-11-29-global",
+      "rank": 2
+    },
+    {
+      "category": "테크",
+      "categoryEn": "tech",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50676723",
+      "source": "Hacker News",
+      "related": [
+        {
+          "title": "Farewell",
+          "url": "https://github.com/p-e-w/heretic/issues/601"
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        },
+        {
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+        }
+      ],
+      "metrics": {
+        "kind": "hn",
+        "score": 1159,
+        "comments": 445,
+        "value": 1159,
+        "unit": "포인트"
+      },
+      "engagement": 66,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-11-29-tech",
+      "rank": 3
+    }
+  ]
+}
