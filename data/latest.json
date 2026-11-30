@@ -1,29 +1,66 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T03:07:19.787Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T03:35:16.715Z",
   "issues": [
     {
       "category": "국내",
       "categoryEn": "korea",
-      "title": "스페인 총선 돌입…보수·극우 연합에 정권 교체 유력",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YMVd1Q2xsUl83Nk5nMHZvS3JBYXlEdGs1SE1SR0pEVzBsX1JFT3ZYNThuRGtTajdxX0pxa2JxdXF4SWRYc25zNGtETlFmQmg4QVljZ0MxSnlJWHpkQk9GOFd1T3BJcE0?oc=5",
-      "source": "연합뉴스TV",
+      "title": "‘당원권 정지 2년’ 최민희 “정치적 사망선고…할 수 있는 모든 것 하겠다”",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWTk1MXVXSlpwNVJnSVloVnlYb2lDVjVzTnRGVEJwOXp4eUhOY1lLVEp3SktxaG5NMDJRSDJuSFRHR3pmSVZYT1p5S1ZxcnQxT3VGSzliUkt2NlJ1WktEWnVzWGlDX01UREE?oc=5",
+      "source": "한겨레",
       "related": [
         {
-          "title": "임대료 규제, 주택난의 해결책일까 원인일까…스페인의 교훈[딥다이브]",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wcjczLXZfMmJ3LWp4MUF3R0lwQzNKZEltVjYwRi1CUUxUN1VIU2VabFR5T3VxaFlNTGxpRGlCSlF6ZHRiU3VxT1B0ZFhic0M1UGNrckwwSVZIbGdKREJFeDc5UjFUUXZlUnFoQVRfVU1jUFVTc3fSAWZBVV95cUxQOVNlamlIWUpoNDNVVTBKeDZfVnlCZDVueklFX3ZiNlZrQ192OGxQTzRZTm5jMmJVZ2N6OHFON1FXQW9vQmQwUEZUb0dlUTJsQThILUNJdnVySl9oUUJkVlFsNlRHaVE?oc=5"
+          "title": "최민희 \"민주당서 '정치적 사형선고'‥재심 기각 시 법적 대응\"",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pNm9HTmhpTV9iVElGdXFNQVRvaTJDbngxdzRLaE5rUE9fM3Rod0U1dWZxa280REVpTFhQcXVfMXo2TGtKVS13OFFNNVJTZzJ2djk3UWphekVPNjh3LTJPZTJtQlZGOWkxRnpnRXdkMFAtelV6UUtVctIBeEFVX3lxTE56c3VvSEZMSTRZREwweHNnME5pZ2YwN1pCa3psd0JOb3lWMU5sS2xzYU1zalNjY3lTVEVDdGxHSW5sVzZhbGxKU0EwblE0QW5WV0g3NUdTZm5VRjE2a0NZbHo3X0U3QjRkeGEwN2Zaa2ZMelk1cW04NA?oc=5"
         },
         {
-          "title": "스페일 오늘 '조기총선'…극우진영 첫 집권할까",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4MWVyYXpUbEhrejY1bWlnOVI2aFlHejhubUlaOEg1ODB1ZkVCdTYxaE5PeWFvS1h1ODRzZ1dFaUZlUTdPWXVvZzlaQWJwWjNOaDMtcV9wQzFaNDlfbnpQWDN2VXU4ZlprLTNZcFozZGxBLWM?oc=5"
+          "title": "김민석 사퇴요구 집회… 경향 “이 지경까지 온 데는 김 대표 책임 가장 커”",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EQTBfa0M5WXVkZHBnb25MNksxWG1RRmV1NVpnaXVoNURsTWhsOEdUZUpwTjUyRFpPSU5BUVRsU1pZbU4wZkFMUnFyY3Awa1Axdzd1QjRxTjc0UlVuTjNsdENDdEEtTUxpVnpNVUZ4MHg?oc=5"
         },
         {
-          "title": "스페인 총선 돌입…보수·극우 연합으로 정권 교체 유력",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CWkJfZEI1TEtGcE1VamUtYXZuZDBoeUpNNV9fRUhxQVpVTmNSR1VxZFBYNm0yQld4ZVFMQVZwRjdnel9iM0FSVFpiejZrdFdmbDJpdlRZUmlXNGc?oc=5"
+          "title": "‘당원권 정지 2년’ 최민희 “민주당 정치인으로 사망선고 받아…재심 신청할 것”",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wQkdyN2U1eV9naFVoZ0FUVTh1NmcyXzRxTGFzdG9FTjlXcFNybVlkcVItbDlrMnFGc25hMGVVVTJGSFpHemcwYWtnVmhqWDNTYVpaM2ZkMmJMZ9IBX0FVX3lxTE1HYlRocFNTQzZ3MkxwX1RZRG01eTVOMk5mT0NuOG1lVDl0UzU4UEZGSkNMb3Z0N0ZDNUl1NlFjUWVnRmx6Vl9IZTAyc2hqWXBVeUNWMWVhdjFwYjhITEI4?oc=5"
         },
         {
-          "title": "스페인 총선 앞둔 산체스 총리 “자체 조사선 좌파 진영이 이겨···패배 상상 못해”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zbmpqU09ZZWN0Qk1QSVdDYWxFdndic2lpX2IwU2tJVzZSRHVJWVEwRzJGS2tTODFUdmlJWi0zMk1XNHlDbENpYmZJellTalVhbExLbzNmVksxQdIBX0FVX3lxTE12RlVqc2lpNDl2bC1Mb1B2Rk9hZ2x4OFhIQzJxUzdZQm0tdnhfTDNWdkhheEJ4b3lEeGdEQ3dXNVRmc1lrQ3kxZXpDUnpjMVN2bVluRV82VUNFVGR0SW9V?oc=5"
+          "title": "[전격시사] 이기헌 더불어민주당 의원- “의원 152명 서명, 양비론 아냐­…최민희 징계는 당내 갈등과 별개” “김민석-정청래 당 수습 책임져야” ‘명-청 내전’ 민주당 어디로?",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HYWZkZWhMbENXT2FMTTM1Snp0dkdOMDU1Z3FROUQ3NFJ1dHBETlotVFN2VjZ1VkF3NlN5ZjJWOFNyOVN4M1Q1alFQNDhab3RnMEdLRGNkaktvelk?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": -100,
+        "label": "부정"
+      },
+      "id": "2026-11-30-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "북·중 “김정은 곧 중국 국빈방문” 공식 발표",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRllfWGlVWXlXVDZPT1kzVm5tNHZSWFgtVkp6dzhaUGdsT1VacXVOTlJGcFJrVmZpUTBzTnFPeWtWaXlKR3ctNTN6UDVTbWI3dFNSUEQzVUVLbS1tcm5wc1NwRHI5UXBrV083ZVlMQTVwaHBy?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "북·중 “김정은 곧 중국 국빈방문” 공식 발표",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRllfWGlVWXlXVDZPT1kzVm5tNHZSWFgtVkp6dzhaUGdsT1VacXVOTlJGcFJrVmZpUTBzTnFPeWtWaXlKR3ctNTN6UDVTbWI3dFNSUEQzVUVLbS1tcm5wc1NwRHI5UXBrV083ZVlMQTVwaHBy?oc=5"
+        },
+        {
+          "title": "김정은 중국 간다…\"시진핑 초청으로 국빈 방문 예정\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00TUo2a0lNOWZQZ1o5U2NOLWtuR3F4cWhqZWRPbDNmcGl6SGUzMy1KRkVhOFlPcW85dnNkWFBRRGtYZl9vU2NaaWZVQ1Znc2hWUFk5Mw?oc=5"
+        },
+        {
+          "title": "북, 김정은 방중 공식화...\"시진핑 초청\"",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KZ1RRaWNWbkwxMDMzMmw3LUM3Y0VzSHVFNlRpYnNJWXVtd2tHT0YxM2l1RV9wOTZzZnZBa2lvYjJuYTZBeE1BVUxfMXhoSXJXVVpfMFVBcUM1Q0VhZ0E?oc=5"
+        },
+        {
+          "title": "[속보] 신화통신 \"김정은, 중국 국빈 방문 예정\"",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3Y5U084UnZHR0RNN3VieldwR3ZoMy05RlRNbmdyVkt2aUNUdzAtaVUzeEdxT1FxdENwM3ViSXM3VjJNV0RpOG81MmNBQW1sRGM4bTJzR2FNalJmcHBvaHhQajVNcHJTTm5IcnF2V2tBYUxMTVhNZDJZZ1lGTXdTNURQWlhUYmUtdUFKS3RQQzRsaEVFOFVUY0FZRE9odw?oc=5"
         }
       ],
       "metrics": {
@@ -36,63 +73,43 @@
         "score": 0,
         "label": "중립"
       },
-      "id": "2026-11-29-korea",
-      "rank": 1
-    },
-    {
-      "category": "글로벌",
-      "categoryEn": "global",
-      "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81LWQ1VnowWFl3S2RsVGpDdGFlS1Raa2JZMTdHX3U0VUxPelVKUHRwZ2IydVZsNG1uOHpHTGNzeElvTFUyclVIci11SjBacWRBMExEb1QxWWc3bG_SAWBBVV95cUxNbEpmeWY0VFNsWjJVT3RaWDlfOGdNajdvVFFPN1lSSEhJYkZuSHhsMWw1TTE5V2cyX0lXMFR6QjB0QnlfSHdzaWY0YWxhaUZxNWZ3eDFVQy1XZDFXMG0zWTA?oc=5",
-      "source": "연합뉴스",
-      "related": [],
-      "metrics": {
-        "kind": "coverage",
-        "value": 1,
-        "unit": "개 매체 보도"
-      },
-      "engagement": 46,
-      "tone": {
-        "score": 0,
-        "label": "중립"
-      },
-      "id": "2026-11-29-global",
+      "id": "2026-11-30-global",
       "rank": 2
     },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50676723",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50690685",
       "source": "Hacker News",
       "related": [
         {
-          "title": "Farewell",
-          "url": "https://github.com/p-e-w/heretic/issues/601"
+          "title": "Banned from Google?",
+          "url": "https://bannedfromgoogle.com/"
         },
         {
-          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+          "title": "If you want failover to work well, use it often",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/"
         },
         {
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+          "title": "The Math Behind Counter-Strike Surfing",
+          "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 1159,
-        "comments": 445,
-        "value": 1159,
+        "score": 703,
+        "comments": 327,
+        "value": 703,
         "unit": "포인트"
       },
-      "engagement": 66,
+      "engagement": 63,
       "tone": {
-        "score": 0,
-        "label": "중립"
+        "score": -100,
+        "label": "부정"
       },
-      "id": "2026-11-29-tech",
+      "id": "2026-11-30-tech",
       "rank": 3
     }
   ]
