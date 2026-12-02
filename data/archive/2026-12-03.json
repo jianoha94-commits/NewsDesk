@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T17:39:31.852Z",
+  "issues": [
+    {
+      "category": "국내",
+      "categoryEn": "korea",
+      "title": "여야, 국채 상환 5조·지방교부세 10.8조 늘려 미래기금 절충",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zYVpvZFFISDlvUzYweGk2Zk4wTUFjUEk1OExNZ2tmVUluaktJQjdoQzBVMFkzWVMzZ3lqcGs0M1VUUVdWanRHXy1nM1Q4bzNBSEc5VlQweFpjWUFPeGt1ZmFxbVM3emZNY3Z4bDdCMkl6YlZu?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "속보 국회, 내년도 예산안 본회의 의결...825조 원 규모",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaHo0Q2M5aTVReE9iQWQzOVNKNEdYVGZwWnRlUnJPUENFa2gzZzVsNzhqSGpNR2Fub2c2eEFld0dNU2RONXJ4eVdyZnhuQ190enpJenY0aTRVbkxkdzVEMGtSSUs2eFdXQXBxQmdCV19TWm80R3c?oc=5"
+        },
+        {
+          "title": "여야, 미래기금 절충하다 슈퍼예산에 4조원 더…밀실예산 비판도",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfeTNGUVNJdnRPeUVlbmN5bGxSQ2U4SkpCcGFvTW9ZVWhjY2hVVGdRV0ozSHRYeU8zZG9Gd2xYV3JOWnBqSHNudGprRHI0SnkzWFZVcUt2MTBfU2fSAWBBVV95cUxPSHJOZWVKSzN3T0V3YTV2aDNUY0d4UGhERmIyQ0tBTVpYeUV0NjJkM2RaREh4Nm8xN3dEc1NXOGlQUW1IY2k5ZWozOGpNZElZTm1JVEZZQmNkQWQ2UmpXYi0?oc=5"
+        },
+        {
+          "title": "의원들과 인사하는 한성숙 총리",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oMnloZUdoMExhMFpsRDVKMjdLQjVPVUU1QUI2YllzM0VMbld6ZF9pUXlQSDk5OFYyak4xNWVGV2RFN3hQLXlaanBxdnROeDRVWG9Zam5VOFdSY1BkOXN0eEo4azkxZw?oc=5"
+        },
+        {
+          "title": "여야, 내년도 예산안 합의…정부안 대비 4.1조 증액한 ‘825조원’·미래대응기금 200조원 규모",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtYkxNb3R1d1dPOEVkTzBXNmYxaUYtTTBpRDdhR1RqR1BBaGtFZlVnWFROS0x5aW1EQTZ1cW9BZXowSVJSQ1MyT0NDS2psVlF6eTNMSXBNeGtzQQ?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 100,
+        "label": "긍정"
+      },
+      "id": "2026-12-03-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "중국 ‘권력 심장부’ 첫 방문한 김정은…트럼프와 동급 예우",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PVUo0dVowd2N4SHk0NEJzTXp6MWdkRlF0UXV3dzZvQUpOZG5iUXFVODdERFNnQmNrNjFpbjhWd1BHeVhRY2RnQ0NpNjJiTHljYklEemV5ZHlQYjJXMGNRS1BmVlFzN1lFc2s4QlRVYzltS19a?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "\"장기집권\" 강조한 시진핑…\"한국은 아무도 신경 안 써\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11bkh0Y21xN2I4WFc0Z19zSGJsQ2JaY2VWZ3czYktBelBVc0p0Y25oU1J5Z0pyTE5GZXNhcEFiWWVtRXg3Nk1HSTZPa3cyMklsUlVfNw?oc=5"
+        },
+        {
+          "title": "국빈 방중으로 시진핑 등에 업은 김정은…부담 커진 트럼프",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBbnBpUHU1ekJ4aEFPV0ZyT0xVSE1ZUnBoOC1PTjE3M2loZXBPR0VmV1NWaFAwQnA3cDJkS0NxcUROZG9jVGpKTzZsZHNXVDZoMk9EcnZ1dzRUQXM?oc=5"
+        },
+        {
+          "title": "북·중, 비핵화 의도된 침묵…대북 협상·북미 대화 문턱 높아졌다",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nRnplY0FoSU5CUm1KVHpHdzY1V0FlOVlZcWtjNk9nY2trT1o4RkhhUXpaNUJiaTVEQ0dXczRzeUp0aGpub3NKWGwwRXVrYThmRTZvZ0VrS0stSDdTaUhiaXJLUVVXM2pEUW9fb0h1ZVBObDA5?oc=5"
+        },
+        {
+          "title": "김정은, 중국 톈진서 귀국길 오른 듯…첫 국빈방중 마무리",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ITzhhOGsteXFnbk1Jb3lVRm5maEZtYV9YU2ItM1NpVEZYVGsxaGVhTlpfYTR6WjZtMkdNRHI5MjhfUlo2RE5NUUc0cEtTdVV2TWVfTzJCZjNIaDA?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-03-global",
+      "rank": 2
+    },
+    {
+      "category": "테크",
+      "categoryEn": "tech",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50718402",
+      "source": "Hacker News",
+      "related": [
+        {
+          "title": "Cryptopocalypse",
+          "url": "https://www.argmin.net/p/cryptopocalypse"
+        },
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0"
+        },
+        {
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/"
+        }
+      ],
+      "metrics": {
+        "kind": "hn",
+        "score": 1714,
+        "comments": 666,
+        "value": 1714,
+        "unit": "포인트"
+      },
+      "engagement": 70,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-03-tech",
+      "rank": 3
+    }
+  ]
+}
