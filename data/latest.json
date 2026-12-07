@@ -1,66 +1,29 @@
 {
-  "date": "2026-12-06",
-  "generatedAt": "2026-12-06T03:21:06.397Z",
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T03:39:36.757Z",
   "issues": [
     {
       "category": "국내",
       "categoryEn": "korea",
-      "title": "[속보] 반기 든 정청래 “민주당, 되는 게 없어…위헌·범법 정당 만든 게 누군가”",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tRHBtVnFzdlBReTFVQ3ZBNTB0TUpGVE1JNnhTLUd3UzhaTWIwQ3BvNXJ2ZDVpYVFoSzQxTUNneEd5dnlCY0VpWFhZU2ZfdGk4VlJ3R054U19fTXhRT0cwUmJWLWlrY0Zrdmh0NFYtcW9Cam1H?oc=5",
-      "source": "한겨레",
+      "title": "한준호, 8년전 “조종훈련생 합격했다”…이듬해엔 “시험 떨어져”",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lbEN0VzdZM21FcWx2MHZhY0hsSnJob09VWHJGN3FoSzVUWTFxeVdYTVBXaFg2MXc4b1NNa3Rmd0EzQXphUjA5Sjl0dFhGNXNoS1VyNHlLby01QdIBX0FVX3lxTFA2aEFKY2NtaUtHaVlCNjVuR3FBTHpjLXpuTXRMTG5RNENqdlBBQ21WZHAwMjFUN290Zk9sV3ZEUTJrcEQ5cUtVWUhHenkwYkZ1Y3JBZlk3TVhSUXpQUXAw?oc=5",
+      "source": "경향신문",
       "related": [
         {
-          "title": "정청래 \"민주당, 무책임·무능\"‥靑 만찬 앞두고 김민석 체제 직격",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YYm52RlgtUEl1ckxMVk5WRmdLbi00eVR0Y3ZieHhybkRKNGFXTTdOQzY2NTNxbTE0cGRSN25jZWc5allVU1ExcGtBN2E0Rm02ZlNJNzY0a1pSTkxMWnJpNkJlME5ETVVmbDZzcW5VUWp0SzA3UE5vLdIBeEFVX3lxTE1TS0pRZXlKVFk4LWYtbzF1T1FtbGVoeE1mNnk0d1pYaWxfalFVQXB3ZVZ5YjhlYVN3MU1NdUZyTjd6RzRkc3Z5YmRUN0x4cjhOaG5rd2lCRTc1MDVXTHRZa2Vidk1hNmVzSUQwVVR4YWkxcDkwcjZrRg?oc=5"
+          "title": "[단독] \"조종사 합격\", \"떨어져 좌절\"…한준호, 조종사 시험 서사도 세 가지 버전",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WQmF2VlplMTNkc0pCaGRyUDhfcEZ4TDQtQ002M2VQUURJNkFaNGhMODVod3diUWpJczI2YUpzYnhiT29GRXN2YlRlYTdrTWNsR291Tg?oc=5"
         },
         {
-          "title": "정청래 \"與, 당대표 1인 중심 정당 안 돼\"…민주당 쇄신 10대 과제 제시",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LVWlpWFBQX3J3UnVMcDg0SUNKekNzVHM3OWVENDNRSVAyYWNqeEUyQnZhSzlOajU4TmZ4MUJsRFhibE5JSlZkYzVmZ1dXUnlfcGg3eEJzZlk1R19WbEc0ZGdUWWRzeHZ3VHZaN1JFZ9IBc0FVX3lxTE1OTUc1OHRWbkN3T0p2NUZKZWRLZENlNTZXRWpJRFR5Uk5qYXdJV2U1dnhhR3h6bTVEYmxYVlRvd3RuZzduVmUtZFZKMm1LaVE1N0tEVm9PMXczaUFEcUxfUzNCZ3hEUUxfM1pjZk84ZmExSE0?oc=5"
+          "title": "김민석, 한준호 향해 “잘못 사과하고, 의혹은 청문회서 소명해야”",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfd0ctb3ZQV3l2VmlGeU5wSG9QN1FKTVE4T05TMEl5WXRwZDZGelYwMjZLRXNSSkpvRk0zUnFkSkhVbWoxcEV0SG9qQURSdDBLQmJpOVk2VEJVNFotNlhHV1J5bjVWOXpWTXc?oc=5"
         },
         {
-          "title": "정청래 \"위헌·범법정당 만든 게 누군가…'반분신' 먹구름 해소해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80X0Z3RVpMQm84Umo0emRCejcwdnhHSnh3Vzd1LUkzdzVoZldlS2ZDc2wxUkFvM1FHV1BPQnVXSFFPVXk5b1d2TkRNVmIxWF9JR2hhNVJhZWRqNGPSAWBBVV95cUxPRXdnbElLZW1CeC1aNjAyM0FFSFE4NUlYTEsxMkZKUFoxSVZ3U05FMDN4MGVuM0ZEaDBaeC1SNVhGcmVXU09udVFZWVpOVUFfMlF5NElUZmdsTWF5QmVYMXY?oc=5"
+          "title": "[속보] 한준호, 학력 등 부풀리기 논란에 “국민께 실망 안겨드려 죄송”",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hVExYRGtiTTJGR3hxLUVJdzh3NVk1bTE4UjRkU1IzVXVFX0pCMzM2eXZ1aXJQSTRvZTVmajdCNlpjblJ5a254OWlQVnh0a2JIWmxNaEhB?oc=5"
         },
         {
-          "title": "[속보] 깃발 든 정청래 “민주, 국민과 멀어지고 당원 뜻 외면”",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5WWZtYmNGaEpnYU9ZNktLd1owWEk1ZGowQ0tfbENyUjVYZHh4UjZtSGItNk5sRTdyczhaY0hrZzR2Y0pGcVBUYzRxbGl6enNacWhkX29TWVZLdjBKMFE?oc=5"
-        }
-      ],
-      "metrics": {
-        "kind": "coverage",
-        "value": 5,
-        "unit": "개 매체 보도"
-      },
-      "engagement": 90,
-      "tone": {
-        "score": 0,
-        "label": "중립"
-      },
-      "id": "2026-12-06-korea",
-      "rank": 1
-    },
-    {
-      "category": "글로벌",
-      "categoryEn": "global",
-      "title": "광장 트리 덮친 러시아 드론…두 살배기 등 5명 부상",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNHZqU3ZlTEp1WFQ4aGYyM1RwbE53WHlUaFJVOUN3a1Fyc0MzWVlTaUpNWTRTME4wdUtsS2RyWXNXNnhDZUJSNjRGTnlQbUpWbWtUYV9yVHVFdw?oc=5",
-      "source": "한국경제",
-      "related": [
-        {
-          "title": "크리스마스 트리 앞 사진 찍는데 ‘쾅’…러 드론 무자비한 공격 [지금뉴스]",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PODFKQ1JONm5tNzZuYzNVVGFSbmVNclB1RDUzQ3NOd3VqUGtyTUlZZ0ZoYl9WQ21remt0ZFJCUjZacjhpakpCY25LLUxIWm5GQTYtbTJNWFhnSVBRZ1V4VW9ZVllIZw?oc=5"
-        },
-        {
-          "title": "트리 앞 아기들과 사진 찍는데 '쾅'…충돌 뒤 폭발",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00a2pYWWNNTnpaY2NjaFpjOVlWV2p1UFV4SDJkeWl2WExqOUhGLWhyVkp4YW5lNDRjdEtRS0VQaDlCcHlVWmswdTRqSnlJeEwwdm9mbVhVczJ6SmI5NHVvdm5kUTlnNUQwcGc?oc=5"
-        },
-        {
-          "title": "러시아, 우크라이나에 야간 대규모 공습…최소 4명 사망 17명 부상",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91c3BaYTBLeWhSSU4yR0wtRkdrREVYR05kV25PemU0UFZWX3RTRGJBMXI1UkQwX2w0NnZoZGh5MnFwT0xvSTNSTDFnNzFqaVI5bTBGQTh3X1pFd2tPOVd0Q1JSX3XSAXhBVV95cUxNRG5IaDdRYUJEMFJUMXktVFVVREZIWjh4cl95X3BWdW80V21pVzBVOS04dVZTb1Y4RWNNU0J1RFUwVnRQQWtndWwwZnl1djFlOVJQb29tbXMxUEllcWJYeDE3RmhGa1NQcWtieC16RUNsQldxX05QajY?oc=5"
-        },
-        {
-          "title": "[한 컷의 울림] 끝 안 보이는 전쟁… 일상이 된 대피",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZmVQUENEVURuNUVVTkNjLXIydTlPNGlHSzlIVHk0eDJJaWl0eXMzZ0N5eUE0U2tWSjc5dzFiZDY1Y19neHk0a0FKRHFSZUZDU0Fuano1V2o1alpYRDdPcFB2U2lBbUZMSlRn0gFUQVVfeXFMTlhYRy14eHN3RWtkLS1FZHdWRW1SaGE2R2hLYUJyVzhEaENhYWF5X0sxaHc3YW1LUkdNR3M3TWprWnBmWEMxSzltQ1E4UWtWdnl2YmtP?oc=5"
+          "title": "[아침저널] 김재원 \"한준호, 숨쉬는 것 빼곤 다 거짓말...'가정적 상처 줄 사안' 터지기 전에 사퇴하길\"",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyZ2hPdm5FRGJNdEk1aTdaTzAweVhCUGxVMWpGa1B6ZGhoU3hfVU5NbDBOc1c4bXM0bUpPeFpkMERubS1zb1Z3dE84OG9ycGlJdUFzUWpSUEtJOTRETTBiQlhyeTcyOXkzVTUw?oc=5"
         }
       ],
       "metrics": {
@@ -73,43 +36,80 @@
         "score": -100,
         "label": "부정"
       },
-      "id": "2026-12-06-global",
+      "id": "2026-12-07-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "후티, 사우디 수도 랜드마크 타워·홍해 발전소 공격(종합2보)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwRlhTZUF2R2pNZ0hFM2R0Y3h0VUNlMlVoYTNKaVhVWUZSVUV4b2JqUnEtTEExa2xVRmZwTExlbjVrQnFrc0NnbkJGbm9OeFJiQ3E5bjctVTJsS03SAWBBVV95cUxPQWpiaC1nQzlGOEJxRC1rb1Rmek5vRlBKbUhodi1IVmVsYVRKXy1XeHc1bWstN21GUGtoREJrRXJMUkRrU3NZU2EyNkRwNUczQWtUMFB5Z0ljcmQ2ZWxESmw?oc=5",
+      "source": "연합뉴스",
+      "related": [
+        {
+          "title": "[영상] 사우디 수도 267m 타워에 드론 충돌…후티 \"우리가 배후\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3YkxmR2N6bURWNld5WTc1OHV2VTVYRGZsMEFkdkU5VEUyRlJINTl5SU93R2F5eDNtTFZYck5lSmpaTEtoalBoejNOSHEtaUg2djZpNzdrVEMyUlHSAWBBVV95cUxQM0UzdUxnQlB4S2szS2FOeFZ2MDJWbGhYek9fRHRpRmRYRTNYTTVfdkFPb0c0aV9xcHhsSEpfOVpKMl81MlY3QWZKbUFWRm9GOU5iZXozM2VING5wb3g5Xy0?oc=5"
+        },
+        {
+          "title": "후티 \"사우디 공격에 사상자 70명 \" .. 사우디는 \" 후티군 무인기 요격\"",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13TVZjczhMMU90SGdxeTRLa205NFFaNktwZXFMb2Jnaml3cmkyVnZwQ1l3OW11c2F2TGVlYzhUZzFia2l5TGRkaEFCbk5hSWpFVDBGd0oyd3hlRFk1MGs5YVpmZFjSAXhBVV95cUxPSWkyV2lzYlk4cHF6UEp0Njh6WElESUFfY0FkZ1lIZ3FRWXRjYXBYUHpRSkNBM0FGU2RyUUNzamdlTkFFRHNHTG5NY0JhSXUxaElWWFR4N1V2cC1QX2lMSEFOdFhYT3pWSUJBNjhST041M3I2am91bjY?oc=5"
+        },
+        {
+          "title": "사우디 도심에 울린 사이렌...\"통제 불능 상황\" 경고한 이란 [자막뉴스]",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VYUJ1cnpVZ2J6MjJLb0NXVzBwX182ODdhRGNSVjJDdkgzek8yZTFZaGpLVm5qZVdfZktjNW1kZzV1QVJYSmlyS0VocW5zRWk4VzhlUGdZQjVJYklRZXc?oc=5"
+        },
+        {
+          "title": "후티, 홍해 사우디 파라산제도 항구에 탄도미사일 공격…충돌 격화",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CM2Fja0xxNE5sZ2JvdjdSMXBjVmJxeG45YnlyYUMybFlhMFpJbDZZcDE0bXVyTUtBTmxsQ3ZiNE1ZZFpQZEdHWG8wVWtZZ1hhVm1HaXU0MG9yOGM?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": -100,
+        "label": "부정"
+      },
+      "id": "2026-12-07-global",
       "rank": 2
     },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "Your Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50772169",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50784883",
       "source": "Hacker News",
       "related": [
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
         },
         {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
         },
         {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "url": "https://mistral.ai/products/vibe/"
+          "title": "Local models are good enough now",
+          "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 1068,
-        "comments": 451,
-        "value": 1068,
+        "score": 819,
+        "comments": 297,
+        "value": 819,
         "unit": "포인트"
       },
-      "engagement": 66,
+      "engagement": 63,
       "tone": {
         "score": 0,
         "label": "중립"
       },
-      "id": "2026-12-06-tech",
+      "id": "2026-12-07-tech",
       "rank": 3
     }
   ]
