@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T10:33:27.295Z",
+  "issues": [
+    {
+      "category": "국내",
+      "categoryEn": "korea",
+      "title": "국힘, 민주 의원들 얼굴 그려진 펼침막 깔고 ‘조희대 탄핵’ 규탄",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93ZjVjMV81MG1jbVJ5Rm5JU2tFbHpnYno4ak95a0JTd2VZS1BmN0tSZ3YyR1lRd0wtc0txLWFtYWxoOUctNkRId3NLTDZac1VWTUFQM0U2VHgtR3phTHBEQlhvOWRfWGZrZ1U0QWdvZ2dWWjJu?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "[속보] 조희대 대법원장 \"탄핵 사유 부당\" 반박",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52ajJ4OGRmMEEtdmpBV1hDbjRYQ1VnQ3pmM3Qyd19PSkFsWnB3WjZIeHI2Q3ZLVFN4bjAzTFZKdGdOSEtIbjh5eDdYNVl0a296bzlDUENFejJnelR0amtIYnVQRjgxSUNYeUdFYTlsaVFrZHhrdU1F0gF3QVVfeXFMUDUwWkd4R0tZaG1IM1JMTHVTZWNGWHdmdXVXWlIwWWVqOGZqa0VHdmZSd1B1U3JaeExZSEhZVjVWeGJ3R1MyNGpEeVRBaThwWnZBVGlvczRxaVQ5dHhIS3YwaHdUR3k1Z0JVVVMtWXRfMWVNTTdGenM?oc=5"
+        },
+        {
+          "title": "曺대법원장, 취임 1천95일만에 직무정지…천대엽이 권한대행",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xMUxYZnU1b24xOFhfVUM5aEZqYTE2SkRZZG1fZTRocFBUem9XX2szRGtSYjZpOU5GN3drcUY5NGxPT0ItTjdZUEhRTDRXS1ItSWxQNmJnTnB6S2vSAWBBVV95cUxOcW1pU1pMb2RTZW01d1puWWxxMjBiZjBiRUNLOEpkNEhnLWFtUXRtSmJfb0ZKWk5ORTAzSFUtRkpSQkxXTWY0S3J0aVd2LVdDekwycE55RFhHdmd2ajRzT0s?oc=5"
+        },
+        {
+          "title": "[속보] 사상 초유의 ‘대법원장 탄핵소추안’ 국회 통과…조희대 대법원장 직무정지",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11U2tPbzBpdlBoWmoweENYNXRITkN4Y3Y3Qll4d3dsSzRlREpHOGw4Zy1CLXp3aWFNaVM5bjlrU3ZXNW9TTkJ4ZVd6WWJ0RjBzZDJEenA4MjlzZw?oc=5"
+        },
+        {
+          "title": "[속보]조희대 탄핵안 가결…헌정사 초유의 대법원장 직무정지",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YM1lYOVY1YjJSdVR1dDQ1NklDNk1mc1hHTHg0b2wyYTUtbThNRXAyWE1yejFmblltbDNDR3g3UnlaU0xZUUVuQUM2OEd0WlVmYTB2d2xEaFNJdmN4cE5pVm4xbzU3c1FKQ2FsMGY4N3FZSWtwSGNZ0gFmQVVfeXFMTjNUZzMxRkZkY1hNUjhKemJ0M1VQbFRjWEZKQVdfOFgxUnpOTXpsbmdIQW9SaEl1U2x4LXBlM3YtTWFMLW10LU1oOHcyOThmNGFiSnVXT1NmS3dpUVd3UlY2NHBaNk9B?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-10-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "합참 “북, 동해상으로 단거리 탄도미사일 발사”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LQ3VTNDdEanJRVklSRkc5VGFlMlJnZWpwdDRDMVY4LWpRX09WOVl6cXhQRW9TWVYyZ25wVWpMS0c1SUVNNGlmaGtjTEYtcElndmdCbmdOYkFULVgxYWg0RVZJbDJRQWhs?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "北, 한미 '북한 비핵화' 발표하자 또 탄도미사일 발사",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jb1NPOFpvS1BSbFNzdTNxZzZlRXBlVG01b0hXUFFYMmE4ZjY0YUJWTzVqNV9SSndBOGlJVzRhLXRXa3hoMVR1Y09yT3luU0lOTU40a2J6Tk05NFVCeVRlbjJkOWNfSEdZa201Q1N4LVlBM3l2UEFrY9IBeEFVX3lxTFA2YlJYNUw1YkpwUGktQjRaYTdRaW1GdXFWUXhVdVhQNUE5alJEdU1vUG1zQkhpUUJSOEVwOGFsSmZqWDdTOFprMzM4ZGppWmVfZXVwVC1ReXBMVHo4MVhEdmFWQUpNZmpCQTJfYW0xY1lkT2R4dy02Rg?oc=5"
+        },
+        {
+          "title": "국가안보실, 北 탄도미사일 발사에 긴급회의 개최",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQZ2NSeEh3cWtkeHF3dDRFaXdPMV9wSkN1OW1ZX2tJOVJiSmo1SWhjc3l6SXRNSlJhZHZtSUlBZ1RsNkZBQkwzOWFxOHRUdDI5YTBTUm5McE9vLTFvekhsT0pYR3cybm8?oc=5"
+        },
+        {
+          "title": "[속보] 합참 “북한, 동해상으로 미상 발사체 발사”",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6d3piSW1QSFZUc0FXUkZqNUlVSmVfYVRhVDVhZ1pDT2dJVG5SQXh6bVRuUTZpRnhJNFdlQkJmLUFxY3VjUEZYd2RwOG9kcEJxZmlBTHFNRFZ1dw?oc=5"
+        },
+        {
+          "title": "日방위성 \"北, 탄도미사일 가능성 물체 발사\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBScVhrY3dRR3JZRXRqRW1GOGxUdVVudU4taVluTTFWdUt4MFd4eENlcFl4Nnc4QmZGTHUxMXo5MnFtUWdNV0VFWk9xOVF0dlZXSzV2M2cya05sQTjSAWBBVV95cUxNcmx5TF93RzVlbXRIVzBodkdzNTZkcXc4Y0o5VXZDMHN0dU9QLUZCcDgxMlFxTEFlaWNMZGt1LWVfRER2bTAxbklGbjMwbFlENEkyR3VZSC1Xb284U0dFS08?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-10-global",
+      "rank": 2
+    },
+    {
+      "category": "테크",
+      "categoryEn": "tech",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50826306",
+      "source": "Hacker News",
+      "related": [
+        {
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "url": "https://twitter.com/i/trending/2130681329087906197"
+        },
+        {
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+        },
+        {
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "url": "https://weightspacelabs.ai/theta/"
+        }
+      ],
+      "metrics": {
+        "kind": "hn",
+        "score": 1094,
+        "comments": 423,
+        "value": 1094,
+        "unit": "포인트"
+      },
+      "engagement": 66,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-10-tech",
+      "rank": 3
+    }
+  ]
+}
