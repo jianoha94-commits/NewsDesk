@@ -1,66 +1,29 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T10:03:31.746Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:06:10.034Z",
   "issues": [
     {
       "category": "국내",
       "categoryEn": "korea",
-      "title": "여론 역행하며 한준호 임명 강행한 이 대통령, 후폭풍 클 듯",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wX3dOTFI5Y0NIU3F5THZKRHZIS2xtTmhFYmg3YlZySUNnVlRDRk9IU0dsWWJYYXA2VmJTYTVRYzVhUVBGcHl3Sm5QNHNHU1BjLTZxV2hTVkdnQW5EWFVDSjBpd3NwOUNxSjBB?oc=5",
+      "title": "인사 독주…흔들리는 ‘광장 시민들’",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5",
       "source": "한겨레",
       "related": [
         {
-          "title": "혁신·진보·사민당 대표, 한준호 임명 비판‥\"어떻게 하려고 하나\"",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OVWM4WF9wQ0d3SjRNREZxNkRBbFF6ZW1Ma3d5M3QxOEJTeGJacEVmN2hxNDVIcU9aQlNNblhwaFV4TmJaQWZWa0lyeXJSRURNbGNMZjNEb1hNUVJRX1BMck5wWmFIOTBVeE0zWTN1ejViWUtkd0duSnNR0gF6QVVfeXFMT2IwSk0zTHM1U1hkUnRBODIydi1lN2FvRTFWQlFBZUotQUx1YklNdjNoeU1OdHpkSVBiRGd2XzM1cERWSDFKdUUyRmhaWmd4SWthQVRMR3MxcDRHWnRVNDF3Q2VDWXg0OFE1aVVzd3VIWXRoeHJTSzV5QlE?oc=5"
+          "title": "인사 독주…흔들리는 ‘광장 시민들’",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
         },
         {
-          "title": "[사설]순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwRG9US19PR1dOLTBMRW9xemxhNi1GUERDeHZGSFJTT2g4MlBsSWNKa2xjNGxqZlR2Yi1ERFNtX3lpamkwLVdwUDI2N0dBQ1VVdUJFeHJRQXZiUQ?oc=5"
+          "title": "친명도 \"실망을 넘어 절망\"…‘2030 분노’ 파고드는 국힘",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDcTZBemZwQWRuU25HQlBwemtUTzdraENBV1lPVUZOeHA5NWhON0xoUlQ2eEJxeW44Y2NCQUFjdC1aaHV2TTZKbW42YkRTTDdjOHB0RQ?oc=5"
         },
         {
-          "title": "국힘, 한준호 임명 강행에 \"홍익표 청문회 보이콧\"",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamhvMEVvQ0d6TWxxeHltdWxIWG1GZjhtU05Bd0haTE5UMUlCclByeE5UczVMWk9uWmxiWWtONTV2UEtSX01SR2FYTlo3cXc1Q2hHRVhyLXp2MTc2NV9ZLUhMQ3BLQmhrVmpxZG9WVzVETVoyb0NUSjN6bmF4R0pkUlNpaGlhQQ?oc=5"
+          "title": "공무원 노조 \"한준호 유감\"... 공개적 우려 표명 이례적",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
         },
         {
-          "title": "[속보]국민의힘, 홍익표 청문회 시작으로 국회 일정 전면 보이콧",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVjMxcTBYZVhVeUZBUmhqVEwzNC1nSWNrd2pjUVJkRDV0dnFFR1c2WGFmMDlzOUZRdWpNX1dtSzVBeXlyMVA1bXNEZEJ6a2VqTUdHNHd4d3AwTElUci1iNDZkcTVIUHVLNE1qRtIBckFVX3lxTFBoblc3dFVrNXVxcTVJNTEwekEtYWI4X053RW9lQ285TGhOTUZUSnN0OUtJSmM5dlJCZzhCYW81eWNyY0lnUlROR3M1Ym9QRnZoUkd5RHV0SWMyVGthVDNtMlk0RXM3VGlTYVBrV2lJQm0ydw?oc=5"
-        }
-      ],
-      "metrics": {
-        "kind": "coverage",
-        "value": 5,
-        "unit": "개 매체 보도"
-      },
-      "engagement": 90,
-      "tone": {
-        "score": 100,
-        "label": "긍정"
-      },
-      "id": "2026-12-14-korea",
-      "rank": 1
-    },
-    {
-      "category": "글로벌",
-      "categoryEn": "global",
-      "title": "중국 간쑤성 5.8 지진에 최소 39명 숨져…시진핑, 전력구조 지시",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83bGVsT091NHBKYWpUOFNva2owcGZtZGhYT0Z0LWhYb0pTcVUxZ25JX2ZKM2t5ZDU1QWJYa2pfa0dUS1VwWkdERGJXWDF3bW53Y1VmQ0haeUFUMEU?oc=5",
-      "source": "KBS 뉴스",
-      "related": [
-        {
-          "title": "중국 간쑤성 5.8 지진에도 61명 사망·121명 부상",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIR3JIWGpLYUF2Zi1KZzVqdXdfTWVKX3BHMl82Q1UzeS1PQ3pyMVNlLVQ2Ykl4RWFDR2FGUUJ2RHk2NmVnWmtQM0ViYmxWVWlXXzF2OFRiWlFQN1JrWFE?oc=5"
-        },
-        {
-          "title": "간쑤성 지진 사망자 39명으로 증가..시진핑 \"인명 피해 최소화\"",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vajhFcTh6SzhjMUh3NzhtOU44OGY1TUREYnU3WXBwVUE1WDFDbldsc1I0QjlaRGJieG82NDg3VnpDMzlYd2NjdWtGNGswS0pSc0t5Y2dhVVF5Rkl4MHp6LUNpWGlNSlp1VmxKdmhQaVFuUld6UkVnatIBeEFVX3lxTE5zX2ZDVmVDZ3pFOHZmcC1jUk1wRlNUYUFJODJKbDhUcXZKOTNiODcwUVJzNC1iaFc4RGRYeU1DSFR1Mkg3XzQzeWF5aWxDSWdlRVFuNzRKNXpHMnQ5WHU3M2I1Q2dVTEJWWmVCcHZzSmpFRWl3T2RqYQ?oc=5"
-        },
-        {
-          "title": "눈 속에 대피소 설치하는 중국 구조대",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pRGc3aDVZVG9NR0pCdlE0MVA5dGl5NW9VRmpjbDRnOGFmZ2lzVGFweC16Yk8wQXcyTklZRzBBSzBBZ2VCQ2Q4OFhneTlZNjE0LVM3MXN3QW95OHpWb2YtTUE0M1E4dw?oc=5"
-        },
-        {
-          "title": "[영상] '콰쾅' 맨발로 눈밭 뛰쳐나와…중국 5.8 지진에 120여명 사상",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NU0xCR1A5QzI4QmdoWFR0RWM0Njl6TEN2U1U3XzRDQUhscWZfQUZaTU1iUjM3QUZnT2ktcXdvM25FTTFGWkMzS1VhWVMtQzloa2xraE9zaFU0UmfSAWBBVV95cUxObENlQVh6dnpCQ2ZyWVkzNmQzTjYwR3RoNTFlQ2pJM2FaMHNyUXFaZi1SNFZZUmZvTC1tTG1odnAzRnFKNDZFVU4yWDRYeHIzb05kZDZHRGxGWUkzdXg1dC0?oc=5"
+          "title": "취임 후 첫 국무회의 참석한 한준호·강유정 [지금뉴스]",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11SXAtLUw5QzZqYVdTQ2FieXlzVm40TVNkQW9xS29YSVhlaGRzOUU3bTZkVDZVeTJEelpoSXBPMWllN3BnbExMem9icFF4bnRpRDRRRXVjYXp0enc?oc=5"
         }
       ],
       "metrics": {
@@ -73,43 +36,80 @@
         "score": -100,
         "label": "부정"
       },
-      "id": "2026-12-14-global",
+      "id": "2026-12-16-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "G20 열리는 트럼프 소유 리조트…각국서 내는 숙박비도 ‘트럼프 주머니로’",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80OXZfX1NnQTdaMEtrM0t5NTBMS1ptaTZPNXA0cy1McjZfTGljT01fbVUyc0w5eDVVaDVUWXM2Sk9uMUZlbnpwNnV3TVQ0TVhCRUMzamxYVmxBd9IBX0FVX3lxTE9QQVpXSU1UeThNdU9abWQ3ZXlyTmFKMGF1dWpYMXYwalR3VDQ1bnZTUTVxSXMyczE2ZU5LdjRwaGlxbUwwbE85T041YUJURTY5c2I5WVdFQXY2aURTN0I0?oc=5",
+      "source": "경향신문",
+      "related": [
+        {
+          "title": "트럼프 좌우에 시진핑·에르도안… 동맹보다 ‘스트롱맨’ 챙겨",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGtDYUY5OGo3aVgyNzdDRnMzLXVtZTByY2oybFJtalpGNlhUb2M0QjJxcjFSeDFBazlCei15VWpnTmlDUkgybDV2cl9VUWlpX3F1MzFtVUswYUVGdU9XX1VKem9jTXpKSnFlZXNhbUlIb09SSXJKb2FpTmxsYXduRkdIOHZjYjQ2eGJMV0NSTHZhZjF3OE14eXREX3FsUQ?oc=5"
+        },
+        {
+          "title": "나란히 앉은 미국과 중국",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZUJjY2wxMHVXYmFzNjY3UEEtWmVUTzdfMnM5XzNyVmR1U24yaHlNbnNaa1MzTVkxWEZNbUZpa1cxazRodDhhaElWelFtNDdSQm5fU1BDYWhqcDjSAWBBVV95cUxPWXI3cncyMUtKcGppY1lnTHpQbm5vR2x0RzBpOW9YMXZxaFEzbm9kN1d0X3hoRXkyel9UUG03TTdmQl9wRnltYW1fRXB1SmR6MVNKMi1zMmgwcThvaksyOTE?oc=5"
+        },
+        {
+          "title": "G20 정상 기념촬영 - 사진 | 멀티미디어",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNmw2eGJQeXRZMW5hZ2V3T2NReG5xckg1YTZ1VUkwOUo1LU96YUZzempVaXJGcXh0MlFUdXd1cnNnbEd2UFV6MFVYMEh0Qm5WbnBSSlI0WVZiZDdQRkY1WWpsMktFQ01Q?oc=5"
+        },
+        {
+          "title": "전문가들 \"G20 핵심은 미중 회담…무역 휴전 연장돼도 불안정\"",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OOUNwa3JJeG16cjRlMHNtVmhyZTZUN2xUdld3UWRsTEYtUFRCVjkyNlFwUGF2V3Y3UlNIXzB4MTVKdkJva3VfQjB5dHh3bW5W0gFTQVVfeXFMTkY4Z3RGNUpOS29nRzRmQU8yYUVGb1FNUS1FbnotRVBwVjRlOTVJd2Z5MGcwdUhVUExrRmJVeExiQUt5dmhOcFFwY0NsVXIzQlZxeWs?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-16-global",
       "rank": 2
     },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50869724",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
       "source": "Hacker News",
       "related": [
         {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "url": "https://gravitylinux.org/blog/m4-release/"
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
         },
         {
-          "title": "First steps on a new server",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214"
         },
         {
-          "title": "Young viewers are losing interest in AI-made content",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 605,
-        "comments": 192,
-        "value": 605,
+        "score": 2281,
+        "comments": 967,
+        "value": 2281,
         "unit": "포인트"
       },
-      "engagement": 60,
+      "engagement": 72,
       "tone": {
         "score": 0,
         "label": "중립"
       },
-      "id": "2026-12-14-tech",
+      "id": "2026-12-16-tech",
       "rank": 3
     }
   ]

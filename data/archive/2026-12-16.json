@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T16:06:10.034Z",
+  "issues": [
+    {
+      "category": "국내",
+      "categoryEn": "korea",
+      "title": "인사 독주…흔들리는 ‘광장 시민들’",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5",
+      "source": "한겨레",
+      "related": [
+        {
+          "title": "인사 독주…흔들리는 ‘광장 시민들’",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
+        },
+        {
+          "title": "친명도 \"실망을 넘어 절망\"…‘2030 분노’ 파고드는 국힘",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDcTZBemZwQWRuU25HQlBwemtUTzdraENBV1lPVUZOeHA5NWhON0xoUlQ2eEJxeW44Y2NCQUFjdC1aaHV2TTZKbW42YkRTTDdjOHB0RQ?oc=5"
+        },
+        {
+          "title": "공무원 노조 \"한준호 유감\"... 공개적 우려 표명 이례적",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
+        },
+        {
+          "title": "취임 후 첫 국무회의 참석한 한준호·강유정 [지금뉴스]",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11SXAtLUw5QzZqYVdTQ2FieXlzVm40TVNkQW9xS29YSVhlaGRzOUU3bTZkVDZVeTJEelpoSXBPMWllN3BnbExMem9icFF4bnRpRDRRRXVjYXp0enc?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": -100,
+        "label": "부정"
+      },
+      "id": "2026-12-16-korea",
+      "rank": 1
+    },
+    {
+      "category": "글로벌",
+      "categoryEn": "global",
+      "title": "G20 열리는 트럼프 소유 리조트…각국서 내는 숙박비도 ‘트럼프 주머니로’",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80OXZfX1NnQTdaMEtrM0t5NTBMS1ptaTZPNXA0cy1McjZfTGljT01fbVUyc0w5eDVVaDVUWXM2Sk9uMUZlbnpwNnV3TVQ0TVhCRUMzamxYVmxBd9IBX0FVX3lxTE9QQVpXSU1UeThNdU9abWQ3ZXlyTmFKMGF1dWpYMXYwalR3VDQ1bnZTUTVxSXMyczE2ZU5LdjRwaGlxbUwwbE85T041YUJURTY5c2I5WVdFQXY2aURTN0I0?oc=5",
+      "source": "경향신문",
+      "related": [
+        {
+          "title": "트럼프 좌우에 시진핑·에르도안… 동맹보다 ‘스트롱맨’ 챙겨",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGtDYUY5OGo3aVgyNzdDRnMzLXVtZTByY2oybFJtalpGNlhUb2M0QjJxcjFSeDFBazlCei15VWpnTmlDUkgybDV2cl9VUWlpX3F1MzFtVUswYUVGdU9XX1VKem9jTXpKSnFlZXNhbUlIb09SSXJKb2FpTmxsYXduRkdIOHZjYjQ2eGJMV0NSTHZhZjF3OE14eXREX3FsUQ?oc=5"
+        },
+        {
+          "title": "나란히 앉은 미국과 중국",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QZUJjY2wxMHVXYmFzNjY3UEEtWmVUTzdfMnM5XzNyVmR1U24yaHlNbnNaa1MzTVkxWEZNbUZpa1cxazRodDhhaElWelFtNDdSQm5fU1BDYWhqcDjSAWBBVV95cUxPWXI3cncyMUtKcGppY1lnTHpQbm5vR2x0RzBpOW9YMXZxaFEzbm9kN1d0X3hoRXkyel9UUG03TTdmQl9wRnltYW1fRXB1SmR6MVNKMi1zMmgwcThvaksyOTE?oc=5"
+        },
+        {
+          "title": "G20 정상 기념촬영 - 사진 | 멀티미디어",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiNmw2eGJQeXRZMW5hZ2V3T2NReG5xckg1YTZ1VUkwOUo1LU96YUZzempVaXJGcXh0MlFUdXd1cnNnbEd2UFV6MFVYMEh0Qm5WbnBSSlI0WVZiZDdQRkY1WWpsMktFQ01Q?oc=5"
+        },
+        {
+          "title": "전문가들 \"G20 핵심은 미중 회담…무역 휴전 연장돼도 불안정\"",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OOUNwa3JJeG16cjRlMHNtVmhyZTZUN2xUdld3UWRsTEYtUFRCVjkyNlFwUGF2V3Y3UlNIXzB4MTVKdkJva3VfQjB5dHh3bW5W0gFTQVVfeXFMTkY4Z3RGNUpOS29nRzRmQU8yYUVGb1FNUS1FbnotRVBwVjRlOTVJd2Z5MGcwdUhVUExrRmJVeExiQUt5dmhOcFFwY0NsVXIzQlZxeWs?oc=5"
+        }
+      ],
+      "metrics": {
+        "kind": "coverage",
+        "value": 5,
+        "unit": "개 매체 보도"
+      },
+      "engagement": 90,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-16-global",
+      "rank": 2
+    },
+    {
+      "category": "테크",
+      "categoryEn": "tech",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
+      "source": "Hacker News",
+      "related": [
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "title": "Permission received from Arm to keep running this site",
+          "url": "https://arm.jonpalmisc.com/?date=20261214"
+        },
+        {
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ],
+      "metrics": {
+        "kind": "hn",
+        "score": 2281,
+        "comments": 967,
+        "value": 2281,
+        "unit": "포인트"
+      },
+      "engagement": 72,
+      "tone": {
+        "score": 0,
+        "label": "중립"
+      },
+      "id": "2026-12-16-tech",
+      "rank": 3
+    }
+  ]
+}
