@@ -1,116 +1,42 @@
 {
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T01:35:54.814Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:27:31.380Z",
   "issues": [
-    {
-      "category": "국내",
-      "categoryEn": "korea",
-      "title": "2천 명 중 반대 9표...고려대 학생총회 탄핵 규탄안 가결 [Y녹취록]",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LSTVHbF9lUl9tZmFwOXhudlF1MmJwUGI4N2gwMEllN1RtM2dlbGpmUUsxaE5rQmZhaktKdFp5T3NOQl8wMDlaY2F3N0hVRzl1UF9fOS1POEIxLUZQc2c?oc=5",
-      "source": "YTN",
-      "related": [
-        {
-          "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 ‘규탄’ 결의",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRb25EUE92dllZTDFZVFdQT3JWcVRCX3pnM3hCVHp0SGZuREdNTTg4aFVjQ2g4cGVkbXVzN09fNHpSVnRzaHJ0ZnFJaVVnNXVZbDJ3WQ?oc=5"
-        },
-        {
-          "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcHdsY24wd3JiOTRWZUFLLTgxcUJGRms1QjI4S2xFd3NvMXhjZ1gzXzU0RThSSWh2dVFHenUzeWtkbU1CQl9WUU8tSHkzSWRpTFljNWJ6YUYzdWg5bUtkWllLVWNFVTZPT1RBQkNsZVplRi1VTXc40gFmQVVfeXFMTmRwQXAwMEJTdU9ZTHRlVHlqSmRTelVwMDhvMzFKMTd1d2RPYWNtS0drTEU5NEMxemZabmZ2eUtkeGJZLTZtc2ZjMmNhZzAwb1hZMW5ieVJjb0NvdWk3aEJUa0hSVlp3?oc=5"
-        },
-        {
-          "title": "학생운동으로 출세한 세력, 타도 대상으로 … 민주당, 대학가 학생총회에 노심초사",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yYjdtaDgtMHQzRU1xNkxqQzBhd3VWV21rZDdlSkpDSEVKcGtSaHdtOVJCNVpkU21BZXhnVHZrWDVKa1VZQU5RaGlnd2lOcEZVR2J2VG1CcDNVVDdaWnpidmo1YjJIbWEwSDhNckxQaGQ0bXBxbEtSbDQ4TdIBgAFBVV95cUxNWWRnWVV1TVRtS2k5c3c4aTBXZmNhU2FkTVotcnhfcDF5SDR3eTR4TXZqV3FsNzVRdjFyWHhObTA5ZndzRXEwcV9yTThPTlAzc1Nlb25aelhfZWEzbDZSWm1oWUNrNVp5UzRuRkxXY1JZenZwcDVsZnBNanluNHZEOQ?oc=5"
-        },
-        {
-          "title": "한동훈 “계엄과 조희대 탄핵, 민주공화정 파괴라는 고려대 학생들에 적극 동의”",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJRkNPOFlQRDN1VEpzR0FBanZFMkpNa0UwUFo1VnJMWV9aa1pJbzRHeTVoMjBPa0owRGhUODRUUGV4eTRkTzFPelVmWUZ6QnBKNXk2dDJOM3F6clB2QWc?oc=5"
-        }
-      ],
-      "metrics": {
-        "kind": "coverage",
-        "value": 5,
-        "unit": "개 매체 보도"
-      },
-      "engagement": 90,
-      "tone": {
-        "score": 0,
-        "label": "중립"
-      },
-      "id": "2026-12-18-korea",
-      "rank": 1
-    },
-    {
-      "category": "글로벌",
-      "categoryEn": "global",
-      "title": "미 의회, 트럼프 ‘엡스틴 법안 거부권’ 무력화…트럼프 2기 첫 사례",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd0ppTkt5Rmo3MC0wTVZxUzFFSzgzenItaWw5ZWtXV3k0dEQyOTlwTW1oYVVtWDVvcUxoNXBCZkF5ajBoVTFLT25xTzBmbDdZUEhabEhZUEZnR2F1dHFkNmUyeFJUYWQ1bXFBLXktOWhPOUd6LW5XU1pySVpCNTByTnBn?oc=5",
-      "source": "한겨레",
-      "related": [
-        {
-          "title": "‘미스터 거부권’ 트럼프의 굴욕…美의회, 대통령 거부권 뒤집었다",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPelF2ck1ZUUhOT3pkS2lYS29xdDU0b2J5Sk9MQlEtNDJGMDVJelBqVDNYNk40ejNJU1FBQ1hUWEZYbXFCVHNBYUxaNWh1TVVnMy1Hc20waDg0bmVoc3RnOTJELVhEdm9wZmJYeV9icnBVMm9mTlYySlA4ZWUwODdTRHF3eXloRW4tTDNveVNERHYxTFJoODVBUjNlN3ZuQQ?oc=5"
-        },
-        {
-          "title": "엡스타인 미공개 파일 언제 풀리나…美 의회 조치에도 장기화 전망",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02cng2OU4xOXBkelFodDIySW4zMHczWV9VU0FzdW42aHR4V1FIX1B3U0NRM2tSVjZiY0x4UnJ3eVZlbWVGbVcyYndmaUZhYU9PSlNVV0lJbC1GcEN1WTAxUk1fVETSAXhBVV95cUxORmpmZFlET1o0RDZ0Um9RVHpzOVhqT1d0NUxUdC00bHBVN3VKemo3UVJaS3JKcHM0UXo0b2FtdHR4Uk5iSUhhdkJOVDZHZkNwNTRPUGxtTUJ2OE9rR3JueDUzUUtqVjFDeS1rRU0tdy0tdV8tSFlFNkE?oc=5"
-        },
-        {
-          "title": "\"공화당 철권통치 이제 끝\"…트럼프 거부권도 뒤집혔다 [소셜픽]",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QQ2Y3SGNaSmFTWmQzM25UdU1oamJicG5jUC0wb0lHVlo5dVpTdHE1UGw4VUZlcEdqdHRiVXJQRUp5UjNtZTV5THd1em9lcEt1akd6Vg?oc=5"
-        },
-        {
-          "title": "더 뚜렷해진 트럼프 레임덕…공화, 민주와 손잡고 초당적 반기",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ScWtYVVNLaDhlWjVPNF9VTk8wSWdYYXVRTWY4ZllRRmxac1B6TU5tbVA0aUxjREVqLTloWUkxb0MtV2pMenJ5UHQ1azI0OXRnZGVUOFFkZEFoX03SAWBBVV95cUxOZmdVUDVUcW5FX1c4QTFEcVVGRkRaX2lpZGxwZDRTTW90Qi0tWmd6ZkJFb3phc25taWx4YnI3NlVPX09GcTZ0TVlMVHJHNmhpSnV0ZWV3T2JIOHk1bFkxZEE?oc=5"
-        }
-      ],
-      "metrics": {
-        "kind": "coverage",
-        "value": 5,
-        "unit": "개 매체 보도"
-      },
-      "engagement": 90,
-      "tone": {
-        "score": 0,
-        "label": "중립"
-      },
-      "id": "2026-12-18-global",
-      "rank": 2
-    },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50924121",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50951237",
       "source": "Hacker News",
       "related": [
         {
-          "title": "Own Your Phone",
-          "url": "https://www.ownyourphone.org/"
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor/"
         },
         {
-          "title": "Bill C-22's passage is a generational mistake",
-          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
         },
         {
-          "title": "Mistral 5 Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/"
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 1847,
-        "comments": 380,
-        "value": 1847,
+        "score": 1136,
+        "comments": 306,
+        "value": 1136,
         "unit": "포인트"
       },
-      "engagement": 68,
+      "engagement": 65,
       "tone": {
-        "score": 0,
-        "label": "중립"
+        "score": -100,
+        "label": "부정"
       },
-      "id": "2026-12-18-tech",
-      "rank": 3
+      "id": "2026-12-19-tech",
+      "rank": 1
     }
   ]
 }

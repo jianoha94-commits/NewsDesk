@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:27:31.380Z",
+  "issues": [
+    {
+      "category": "테크",
+      "categoryEn": "tech",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50951237",
+      "source": "Hacker News",
+      "related": [
+        {
+          "title": "Anna's Archive Torrent Swarm Triage",
+          "url": "https://project-elyx.github.io/ATor/"
+        },
+        {
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ],
+      "metrics": {
+        "kind": "hn",
+        "score": 1136,
+        "comments": 306,
+        "value": 1136,
+        "unit": "포인트"
+      },
+      "engagement": 65,
+      "tone": {
+        "score": -100,
+        "label": "부정"
+      },
+      "id": "2026-12-19-tech",
+      "rank": 1
+    }
+  ]
+}
