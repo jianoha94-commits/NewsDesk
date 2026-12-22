@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21T01:24:03.123Z",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:23:31.935Z",
   "issues": [
     {
       "category": "국내",
       "categoryEn": "korea",
-      "title": "조희대 측 “탄핵심판 변론 여는 것 자체가 사법부 독립 해쳐”",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSzNZbnU1ZWR1bjFTNnlsQy0tYmY1d2l5SWtaZGtncXpSNkYtS3pSTThXaUtTSGVsQldxTVVLQm12MDRVenpCbTRzMU5fX1g0TlQyRXJLb1hnZUU?oc=5",
-      "source": "KBS 뉴스",
+      "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5",
+      "source": "한겨레",
       "related": [
         {
-          "title": "'9명 규모' 국회 대리인단 출범...김민석 \"여론 변할 것\"",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50V21qempQMlNQTndiVnFweWE2Tk9oLThGTFNfVjVfQkFlckVaUkhadXZfanJyaEhDY1RLLXZoYkxzR0x5UU9PZ2hFVWM0dHBmTWozWDVwWEhaV0d2a25JN1ZqR3Bkc1c3eFpZLVdocw?oc=5"
+          "title": "학생총회에 여당 내 의견 분분‥\"조희대 비판 없어\"·\"정치개혁 필요\"",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bnl5bDgwVVRxa3NHYWxFS1UxV2pRY1ZWOFRCTDY4SFdJYmlETWxKb0hqZDdHQV8zcG9oQzFtRWF6RW9PeUdpSk5ZQlJqZy04MWJmUkFxc3drU1pnN1lkRHl0YTI1dkhnVG5fWGdudExLMk5TUFJvNDhR0gF6QVVfeXFMUGprSHR6cmFGck8wampmRUstWHFSVXNSeENkT2FhWExabFdsMGFibjdfRnZYSjRBZ2lnSE02bUdNM2E4Y1dZdUZXd09GQ2lONjMwejlvSHZEaGgzT2hOMlJIcVlaa0hiMVV6RVprV2dMZnlpVlRfemZCYUE?oc=5"
         },
         {
-          "title": "曺측 “변론 여는 것 자체가 사법부 독립 해쳐…각하돼야”",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCNHhncEU4ZXBSSHJ1ZTU3dm5DczM2VlZwT1VZTTY5eGl4RTNReWZPV1pwUDF0d2I3S2VDRkJjckoxeTNqRGsyVmlpeUp3SnNqSTJ4S0VVM1o2S1dhY2wyQTgtc1NkUW5LcW1vREUyN1pVT2NsVnfSAWZBVV95cUxOVTUzQlNoSXYtUWxFUEl1WUx1T1RFeGFuSHhMRnBmUGc4TmJtckRnOEJoNzNUYWdicjRrNlZNTEE0OXBsQU9LNnNlOVVZUjZaUXRTTkdyM3VDVmhIS3VUVTZJOWRRa3c?oc=5"
+          "title": "법학교수회도 탄핵 반대 성명 \"젊은 세대 용기가 우리를 부끄럽게 해\"",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bnVaZEEtWlRkc0kxeWVmYlBOQWtqWDNUM0dPTVN5ZjFweUlkRFJiVUFjUUllUHlrcGs0R2h1bENYQjU3Nzg2ZksxcUFtNmdtMHM2Ug?oc=5"
         },
         {
-          "title": "‘대법원장 탄핵심판’ 심리 본격화…“신속·공정 재판 할 것”",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBa0NwZjFWRElCbEcyLTRuMGkwSmw5UElqOU0zQ1NjZHE1Q1hPYmN0emc3LTNoVkkwR19YaW5VU0U4S1dUQm85MFpEX0piY09uM0tWcHY2aTVQdzVFNWhlZk9SRjJUZw?oc=5"
+          "title": "“마! 함 해봅시다”… 밤샘 추위 녹인 부산대 학생총회 ‘말말말’",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbUJoQzRRbUlKWUJ1eFQybnhzYzh6cDBLcV9HVzI3LUs5QTJWS2tVOGhZcmRDTTRRSFlMdGc5MHVjTUZwcjlySG9LSDV2NlJkNDlrWVp1OFZnVWJGMDNWSF9fbTV1M0NBT2k5eVpkM1lqQzNXSWtiQVMxN3doUTUtVERNRG5pUQ?oc=5"
         },
         {
-          "title": "현직 때 “행정·사법부 견제 수단” 탄핵소추권 인정한 조희대 대리인, 어떤 논리 펼까···21일 답변서 제출",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
+          "title": "\"학생총회요? 안 갔습니다\"... '탄핵 시국' 달아오른 대학가, 또 다른 목소리들",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HVXNfQlF3NXdZRE9hWFVGQ214cXYzd2cyeW02Y1BKYVFHRFJlUHdZbjIxaWtyUzhCYnk2SFA1TndQVW9pek9IYkhEUFJrRlBlN29RTjQzZEIwRWRYaUNYa2oxVURETk5rcXRoTkx30gFzQVVfeXFMT3lGdy1pOFpyTGdZVnR5NzZ2S3dfOEtEV1NUeDN4Mkt2S1lpSVp5WEpaa3dnUWxGWVB5STZKc0ctMDhHZHJ3M0RhX0tFejVZOW1KZ0dBeUdIcllQbElLWXdFWlBXVDdqRXg0TTQwMFhjNS1Jaw?oc=5"
         }
       ],
       "metrics": {
@@ -36,31 +36,31 @@
         "score": 0,
         "label": "중립"
       },
-      "id": "2026-12-21-korea",
+      "id": "2026-12-22-korea",
       "rank": 1
     },
     {
       "category": "글로벌",
       "categoryEn": "global",
-      "title": "美 정보당국, 세르비아 탄약공장 폭발 배후로 러 군 정보기관 지목",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGOGJaeWNTQUV2M3RnRlhVT3ladGs1STV4aUxfVzROQi1NY3B6R0tzOVU1UzFZZXg0cEdGaFJwT3lkdmExYk9KX0x0NTNZMFF2cWREa0llUm9veURs?oc=5",
-      "source": "뉴스핌",
+      "title": "네타냐후 \"美 없이도 이란 공습 준비…아이젠코트 총리가 취소\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ISHE1OFBwTWtpT1VWcHZENkV6dHhnWEZ3aGlBeHNUVFhYZ3RnTTdwWUtVVGI2Q084bHRpVWg3OE9uazBjbzRCTXVnZGhGdDBlMm92dERzWDlBeVXSAWBBVV95cUxPdF9HQW0wMEhSVUQ5RWRuVXFPZDBVYnktOGNLWlp0c2M4SncxUHd2RDBtUkhuanNZRHhHVjNUZjhhU2JNWHVmOUdxVXFJaTdYYWRHdzJibVZHTWxWRklPOEg?oc=5",
+      "source": "연합뉴스",
       "related": [
         {
-          "title": "\"美 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPRHlKTk9vX1VmS3pqSGk1LVhFTFN4MXZIa2tSOEhEbm9GMmMwNzlDaENBenpsQ0RpaHlNVlZ6WkhKMjJOUU9ld1BuMWhrV18tVm1mRi1tN1ZtTnPSAWBBVV95cUxPOFRxejZaMTAzMHJRRURKV2pXMzRxUi1mbjk2LURYYTNWUUo3VUNWeWxROHRXS3VZTVZvbmxXQXJpMUc1blJFNURZUVUwYW5laWhldzViS1JYSEFfU3hhaGU?oc=5"
+          "title": "네타냐후, 미국·이스라엘 정상회담 재뿌리기 나섰다",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fT21uVXl1blFDQUtxU0lvb0NRTEpSRkpla1l1VjFrb3piOXZvZnUzNTBZU2xOUllQZ19FWGNFLXhfRjB2Qno0YXZPOWN4MHhD?oc=5"
         },
         {
-          "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막뉴스]",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vaDFkYW5ONkxjaDVYYi1ub3RNQnhoV09kWmgwX0gzSlQtNzhHQ05JeWdncEYwa3BIOWc4XzFMS25IVVEwWU5hTG1LYWN2dzlZdTdteWh4X1gwU1lETUE?oc=5"
+          "title": "“후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YU2tPbU0xc0xFNktYZ08ya0dMTks5YXA1LUR4RkVOcHNaa2dRQzhyMzJkMk5peUU4VVl0OGgyQjNWaDBaQjVMbkg1aE5maU1Gc0MwdmxNOEwzaGwxbGd3TlB5ODFSQQ?oc=5"
         },
         {
-          "title": "“세르비아 공장 폭발-루마니아 상선 공격 러 배후” 지목 잇달아",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RNDVrTkNESEJkTjRGMnN1VnpZWVNEb3c3RnlXRzJxUXd4Y0I2U2ZGVElrRnRLcWFlUV9nZTIwalhlRTZsWEVrQlBCdksxenFmRGdFUGRpQUhtd3A3ZzE4Z3FLX1c0U2JaNExFelJmbUYtZWvSAWZBVV95cUxNRU5yOWRfSXJjbXZlczZ5SUxsY0czRlBqTzBDdkhPWW1OenR5REM5NkZ1Z1FodGJHUl9KdU1VY1MtM2ZMNl9mMHFPb0MtS1dhd2hQR3NGZ1o0ZTVFalB4V0lSTGhRNUE?oc=5"
+          "title": "이스라엘 폭력 시위 배후는 네타냐후 \"정부 무너뜨려라\"",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGJ1TFBEZkZtUFFzNXdtcnhlMktFX3R6M0NYUWhNc1FrR3FMTnFkWllpRXNYUGZ0QVBjUnZtVG5LYnlMRVViMDNjY0Z6RlZEdWNhNUNrcU9zNVdCUkQyamkwNmZIQzJpMVM5dTdjQVhmZlJjMGtkWVdKWV9zZ09ScG5lTWlOamdwYk5FMF9FMW1GTjExeFlQZDAxSGxfZw?oc=5"
         },
         {
-          "title": "[속보]세르비아, 폭탄공장 폭발사고 수사에 국제사회 도움 요청",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00elM5M2c4VVJ4MjU4bnBlYWwtdHpzM0NYNjc2TDM1LUdMT0RWUzUteTk4YzB0WW5XdzYxQTJudFFEajRSRGxXTUlPaXNTdXBzTHluTG5CT3hqYVdnd2VMRXRHLVPSAXhBVV95cUxNWVNIVzVLcXdxYVpydjIwdkxZdklWLUJ2RGpLeENwaU5wZ0Z6bXV0NFhhUHJvSjV1UmpmYy1WTnhxSExZbjcwbGxrTEZ6WDRkVU9YaFUtMVV3SGY4cnhpeWY4TjRLMjBkNXRwTDZPTzVma1pFT0Vxd3U?oc=5"
+          "title": "이 국방장관, 네타냐후가 권력위해 '불법 군사명령' 내렸다 비난",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xOFFpTHVUYWxhUGdPbGlCMmhvak51Y2sxRFktaXl5WV9kM0d2OGlsVkEtZjJiVzdCOHJEdVRCWHhzQkFMRzlvYUdieU8wQUZWSENWbHV1bkFLcEJkRlZaRTVJU0HSAXhBVV95cUxNZDFmR3lIZWh0alNVa2hnRzBzVy1BMjBBa0l1S2twWl80QUM3SlotMzdJMFNBNE1sRkNqZUxBMWJTU2U2b2RCOGJSRU9tRWRVTDZkNmJnOXVaZXZUMldJQl9qSUJoX0NLMUtKT3pfV0tpaEFhRHRTV3Q?oc=5"
         }
       ],
       "metrics": {
@@ -70,46 +70,46 @@
       },
       "engagement": 90,
       "tone": {
-        "score": -100,
-        "label": "부정"
+        "score": 0,
+        "label": "중립"
       },
-      "id": "2026-12-21-global",
+      "id": "2026-12-22-global",
       "rank": 2
     },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50995718",
       "source": "Hacker News",
       "related": [
         {
-          "title": "TypeScript's new Content Mapper API is a big deal",
-          "url": "https://colinhacks.com/essays/typescript-content-mappers"
+          "title": "Opus 5.6 can't write a tokenizer",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
         },
         {
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+          "title": "Pi Roam",
+          "url": "https://pi.dev/roam"
         },
         {
-          "title": "Show HN: A web browser for going down rabbit holes",
-          "url": "https://news.ycombinator.com/item?id=50975131"
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "url": "https://www.jonat.li/writing/share-your-traces"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 1384,
-        "comments": 599,
-        "value": 1384,
+        "score": 1031,
+        "comments": 1188,
+        "value": 1031,
         "unit": "포인트"
       },
-      "engagement": 68,
+      "engagement": 71,
       "tone": {
-        "score": 100,
-        "label": "긍정"
+        "score": 0,
+        "label": "중립"
       },
-      "id": "2026-12-21-tech",
+      "id": "2026-12-22-tech",
       "rank": 3
     }
   ]
