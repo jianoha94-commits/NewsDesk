@@ -1,66 +1,49 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T02:51:27.627Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T02:51:43.966Z",
   "issues": [
     {
       "category": "국내",
       "categoryEn": "korea",
-      "title": "김정은 “트럼프에 여전히 좋은 감정…한국은 무조건 배척 대상”",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NUdyM2xzX1VXRHJUR1FHdDdZdzFaY01lTnREdmpDTVR1TVBUUzFvZDlSUGd3UXVGMDJLQW05LWx3bDBmaEp1M2sxNDBISEd3T1NXeXNhY1ZmdUxwZXcyNzN4LXh5dVdJ?oc=5",
-      "source": "한겨레",
-      "related": [
-        {
-          "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tQXVEMkx6UzItbVFweU9EaWxhSW53R1FxOVNNTkJPSndXZUZvTlQ3bTNwVFpUS3hybkdEV0UwVS1iZHY1NWpiSFU1aWtyQWtnM3JsLURhcGhmZkFsNVRnVkRtYUVESzZrNC1XTHNtNGZlUWROcnd2eHlB0gF6QVVfeXFMUDRfWEFEYnNHS1ZmUmlJRGJ3V0pIZUR5eWF0NldkOWJweUpfTXk0TUpuOE9RR2M5bTBVbzdCcVEtNnMyZVI5ZV9MUlJic1UxOFhsZ0trVnUtWGNvT0xFN2Z2UFBKRFFDREV1djVFU1ZnVGRxZmlTYWhGdWc?oc=5"
-        },
-        {
-          "title": "北, 대남 적대 재확인…'국경요새화' 위협에 MDL 충돌우려↑",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iLVJxaGhyaVZhdDZTbHhFVTZ5X1hJX1lRdHotR0s5WVNPRkpKam9Cbmw3Ty1jQlE0NVUycUlzVTlCOFlmYjIzQ3lINDdSWm1fYVJJb04xb3cxNWvSAWBBVV95cUxNcTllMGpHNDNLeE5sOGZBREJrbXlZRHNYRnVXTUpNd0ZETS1iTy1IOXR2eTd5ZTF5TndWb1NWdVZpdHZUZF9uVkRfZ3Q3ZTlxUUo0TXBoOFVZSDUzNmlBY1Q?oc=5"
-        },
-        {
-          "title": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
-        },
-        {
-          "title": "북한, 주창일 국무위 부위원장 선출… 김정은 최측근 조용원은 직책 하향",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHZiZWE0c1dyc3gxUmplOWZ2TFN1WFdBVWZtejZ0a2h6Y1lRTTNLblRpdFV4WHVxTmdNb2RuX0N1VHJnRlZhckNwOVJEN01NZ3VwU2oyXzRFRUU5QkdveFAxcnVmdXZlVVRCekR3VmZwNi1mV010V1ZxRk1MRm9aYlNfc9IBlwFBVV95cUxOMU1rVzlwdm1oMmFrQzY5U2cwa0FPT0pycnNXOEkxUHBDeWExMm9WNTRmdUtJeHd1U2Q2MjNGeWZuNTh1NDNIekZzNGVIdHBweDYtdFJZWkh2ck5MM1V1RTdUbGVlbTFTYW10UHp6ZXpWbEF4VXFXR1BXVFItTlFpVU1LbjBtQnRiYlpfS2I5SXl0c1YyLU9z?oc=5"
-        }
-      ],
+      "title": "“회피와 은폐 전략”·“국회가 입증하라”…재판 뒤 ‘난타전’",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Da2E1SnZ2Q2pvU0xxMk12eUZaWjM3MWFraVFrZ2RlUlA3d3FCMlE5SkFjVGFZMUE5ZllaX3diWkloUk5VZnAtWmlfelBCeC1QQnNiR2xxamZjQkQ1QW0zOTNNbnViUQ?oc=5",
+      "source": "KBS 뉴스",
+      "related": [],
       "metrics": {
         "kind": "coverage",
-        "value": 5,
+        "value": 1,
         "unit": "개 매체 보도"
       },
-      "engagement": 90,
+      "engagement": 46,
       "tone": {
-        "score": -100,
-        "label": "부정"
+        "score": 0,
+        "label": "중립"
       },
-      "id": "2026-12-30-korea",
+      "id": "2026-12-31-korea",
       "rank": 1
     },
     {
       "category": "글로벌",
       "categoryEn": "global",
-      "title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5",
+      "title": "미 정보당국 “쿠바 정권, 붕괴 조짐 없어”…공습 역효과 우려",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5",
       "source": "한겨레",
       "related": [
         {
-          "title": "미국 규탄장 된 안보리‥중러 협공, 美 동맹도 외면",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hRjZXRzMtTmRWRFBDWngxM0dUYmdkVnRuSTRLZkF6eHBLQ3IxcXBCNW9id0VDeE1PMzRkM0FfVlVfY1VJa3BTZzE1R1BmSUF2Mmg1M0wyZElZZ3lxRUJPMF9ibmZQZy1GeVlzSnZ6V2ZCTWsxQkHSAXZBVV95cUxObHZtR3pJOWNrU3AzWWkxMkprUWdiRl9MRjdGd2RWd1BXZXk2Rk56U282R1FQMzlaYTNnWGkyd1FZeW1RRmRJSWJQTEl6NHdCUk5pbTJtUnVLRk5VcW9nZmUzN2d1c0h0TkdacGV5M0JONE9QWGtn?oc=5"
+          "title": "미국 정보기관 “쿠바 정권, 트럼프 압박에도 붕괴 징후 없어”···공습 효과 회의론",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hMnRIQlRGYXRXWTR0T0duMnZWVTBxTHJVWmFyWXZVZk5rYmt6R0lCanNGVWNyZDV0MlNFdUhQSmNGeld2T2xIczhKWDVoVWNDd3pFX2V6Y0xPQdIBX0FVX3lxTE9UVHBCRlJVSkpwUGcxVmxuU2VfVjVSUFpHM1BHeGJhTEdmOGRWSV9UM3phTU9Mc193Z08wVzNRY2pyRVdYZFlSVkRMc2Q2cXd1bkNVeUJ2LVgtdVoxclFZ?oc=5"
         },
         {
-          "title": "정부, 美 쿠바 공습에 \"확전 위험 우려…평화적 해결 희망\"",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQTXUtNVZwY2hsTjBIcDJESUFBNG9XNUgxUU1qUjRfdVNkRUxzeXRoUWV5UWtBYzFDcm1nSWV2ZzBnX2ZOQzdBM3h5b1VDQ19qUW1fSEFWaGdIMXfSAWBBVV95cUxNZ3NFUWFoQVMzbnVIajN2ZGhNZVJVaENXZThwbXJQajVqeF8tRUE4NG1iWGtSTjBibWhZS3lNM085U0ZHMFphbFdOX0FHbTdaWWNoLW5GcTRLaHQyU0x6MUI?oc=5"
+          "title": "유엔서 미-중러 정면 충돌…“신 식민주의”·“훈계 거부”",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51VF8yM2hITTZlSDFEME9LTEszYW84bllYWVNGMlUxekJ0OHBjM1J5dU1iX05XOTE2NDd5Rm9neWV2Y0xWS1dZd1ZQRkh3YUI3LWdkYWxvX0h5bkU?oc=5"
         },
         {
-          "title": "‘쿠바 막후 실세’ 라울 카스트로 \"미군에 생포되느니 죽여달라\" 지시",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pdlUwYWROUkF1dmRlbVNCc2ZQRWkxaEw3U0VRVk1tb1BRZHNDQnptUEFTMDBTcG9DeHRiam5VR3I3MF9CejBBUTdOUFBKV1h5QTM2ZQ?oc=5"
+          "title": "前 주중 美대사 \"트럼프 대만 발언, 美정책에 지각변동급 전환\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rY3VISGhtX3g3TGNPdEliNy12amZMU3FYWWtwMm4welpGNmx4UDA0WUpxdWpXNUpGLUQwWXotU0lqUEtyb1B1QVE0ZWVNQnNyd0dSQTdrd1RuZjjSAWBBVV95cUxObW1zNVgtMDI3WW9iNW9nTV9PUy13VnE3b2pBMjh2WjliSDFaWDlhOGN4X2lWaTc0UnFKcjluVGkwU2lldjdXR2VmZDFxM2x0WU5fYmUtNHdQM1l4UDZ5X0c?oc=5"
         },
         {
-          "title": "쿠바 랠리?…이 와중에 주식투자 권유한 트럼프",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yRzRRYWVHVFNRZUFZaWZhWlFaaWlKNF9Rd0w2Q3ZsNFAtR25xNnJUTzNHV0ZiUDNBZlV4bkRqbUpHcGU0RUUzN0RWY3pNUVIwSUlDc3gtUW1vSjFZYXo1MzFkZHhsQzJoalMzcGFnY25PQ3fSAWZBVV95cUxObWJkVmt3NV9mZHJ3blV5MjVZX21RVFlvWDQ3d1dNYUt6X1RPMWQ4cGM1bW1qTlFhUnV5b29LSkdic3lCVFZLZU9OZHhxaGt2V2dBRzcxNVZuMlU5dS1MZWZTM0JzdHc?oc=5"
+          "title": "美 쿠바 공습에 자국민 최대 1만2000명 발 묶여… 외교관도 못 떠나",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SMU52d0V4QmEtQVUwb1dGV1R6c0xHT0RYdDYwdEFsS09Dd3BZaUNIaVRoZVJzeldhMlpQN3NlYktONGo5dFhNaUREUFdteWh2QVZpM0NZakwtVnF0T1dMWEM2TThrR1BpWno4bnVCTF9GQknSAWZBVV95cUxPc2N6LURFNUZOYW1SRWdwUWtKUlNWT1czbWNOc1U5VjdMaXhzY0RpMjRyNzAwTWhUVUhBOUFRbXB0ZWNKNk12bjlxVHl5bVNwTEU2VHB3U3BoZWphLW1vb2RMQXc5a0E?oc=5"
         }
       ],
       "metrics": {
@@ -73,43 +56,43 @@
         "score": -100,
         "label": "부정"
       },
-      "id": "2026-12-30-global",
+      "id": "2026-12-31-global",
       "rank": 2
     },
     {
       "category": "테크",
       "categoryEn": "tech",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "discussionUrl": "https://news.ycombinator.com/item?id=51104011",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120999",
       "source": "Hacker News",
       "related": [
         {
-          "title": "A 26-year-old glibc bug that gives you root without a password",
-          "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/"
         },
         {
-          "title": "Europe's Electricity, Live",
-          "url": "https://380kv.eu/"
+          "title": "Shrooms.md – recreational drugs for your agent",
+          "url": "https://github.com/xraymemory/shrooms.md"
         },
         {
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "url": "https://github.com/simeronAI/marlin"
+          "title": "A list of websites that are closed for the holidays",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/"
         }
       ],
       "metrics": {
         "kind": "hn",
-        "score": 1558,
-        "comments": 778,
-        "value": 1558,
+        "score": 954,
+        "comments": 459,
+        "value": 954,
         "unit": "포인트"
       },
-      "engagement": 70,
+      "engagement": 65,
       "tone": {
-        "score": 0,
-        "label": "중립"
+        "score": 100,
+        "label": "긍정"
       },
-      "id": "2026-12-30-tech",
+      "id": "2026-12-31-tech",
       "rank": 3
     }
   ]
